@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Composición</title>
+<style>
+    
+    body {
+        margin: 0;
+        background-color: #0099d8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 45vh;
+        font-family:"K2D", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .container {
+        width: 600px;
+        height: 300px;
+        background: #0099d8;
+        justify-content: center;
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr;
+        padding-left: 40px;
+        gap: 1em;
+        flex-direction: column;
+    }
+
+    .oval {
+        grid-column: 1 / 4;
+        display: flex;
+        justify-content: center;
+        align-items: top;
+    }
+
+    .oval img {
+        width: 520px;
+        height: 220px;
+        object-fit: contain;
+        justify-content: center;
+        background: white;
+        border-radius: 50%;
+    }
+
+    .circle {
+        width: 120px;
+        height: 120px;
+        gap:4em;
+        border-radius: 50%;
+        margin-left: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 40px;
+        font-weight: bold;
+        flex-direction: column;
+    }
+
+    .white { 
+        background: white; 
+        color: black; 
+        flex-direction: column;
+
+    }
+    .black { 
+        background: black; 
+        color: white; 
+        flex-direction:column;
+    }
+
+    .circle a {
+        color: inherit;
+        text-decoration: none;
+        position:unset;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="oval">
+        <img src="lokoj.jpg" alt="Imagen central">
+    </div>
+    <div class="column">
+        <div class="circle white"><a href="https://ivanbermir.github.io/practica-1/">P1</a></div>
+        <div class="circle black"><a href="https://ivanbermir.github.io/practica-3/">P3</a></div>
+        <div class="circle white"><a href="file:///C:/Users/Usuario/Desktop/Curs%2025-26/R.%20Interactius%20aplicats/1r%20trimestre/Practica%205/project/ivanbm.html">P5</a></div>
+        <div class="circle black"><a href="https://ivanbermir.github.io/Figma-Layout-Design/">P7</a></div>
+        <div class="circle white"><a href="https://ivanbermir.github.io/Practica-9-Calendar/">P9</a></div>
+        <div class="circle black"><a href="https://www.figma.com/design/CVkYlDbG0Z5lzilHX6JwF4/Untitled?node-id=3-5&t=bsJBb6lz1Sgr9y3V-1">P11</a></div>
+    </div>
+    <div class="column">
+        <div class="circle black"><a href="https://ivanbermir.github.io/practica-2/">P2</a></div>
+        <div class="circle white"><a href="https://ivanbermir.github.io/practica-4/">P4</a></div>
+        <div class="circle black"><a href="https://ivanbermir.github.io/Practica-6/ ">P6</a></div>
+        <div class="circle white"><a href="https://ivanbermir.github.io/Processiing/">P8</a></div>
+        <div class="circle black"><a href="https://www.figma.com/design/LeaSwPZahPOTrmLHu50o3x/Designer?node-id=2-2&t=Qj2yKUMRwzFHgl7d-1">P10</a></div>
+    </div>
+</div>
+</body>
+</html>
